@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#25483c">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Find where Fr. Bobby is celebrating Mass, with times and directions.">
+  <title>Where is Fr. Bobby? · Mass schedule</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2325483c'/%3E%3Cpath d='M32 13v39M18 26h28' stroke='%23faf7ef' stroke-width='5'/%3E%3C/svg%3E">
+  <style>
+    :root{color-scheme:light;--paper:#f7f5ef;--ink:#27352e;--muted:#657168;--green:#25483c;--line:#dedfd6;--white:#fffefa;--accent:#a68b58}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}button,input,a{-webkit-tap-highlight-color:transparent}button,input{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}a{color:var(--green)}[hidden]{display:none!important}:focus-visible{outline:3px solid #a88542;outline-offset:4px}
+    .page{max-width:720px;margin:auto;padding:42px 24px 28px}.masthead{display:flex;align-items:center;gap:12px;margin-bottom:36px}.mark{display:grid;place-items:center;width:38px;height:42px;border:1px solid #bac4b9;border-radius:20px 20px 6px 6px;color:var(--green)}.brand{font-size:12px;font-weight:650;letter-spacing:.17em;text-transform:uppercase}.masthead span:last-child{display:block;font-size:12px;color:var(--muted);letter-spacing:.02em;margin-top:1px}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400}h1{font-size:clamp(33px,6.2vw,46px);line-height:1.12;letter-spacing:-1.5px}header>p{color:var(--muted);margin-top:13px;margin-bottom:31px;font-size:17px}.section-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:13px}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:11px;font-weight:700}.date-text{color:var(--muted);font-size:13px}.today-section{margin-bottom:32px}.mass-list{display:grid;gap:13px}.mass-card{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 23px #26382b04}.mass-main{display:flex;align-items:flex-start;gap:27px;padding:26px}.time-block{min-width:126px;border-right:1px solid var(--line);padding-right:25px;align-self:stretch}.mass-time{display:block;font-size:36px;line-height:1.12;font-weight:450;letter-spacing:-1.5px;font-variant-numeric:tabular-nums;white-space:nowrap}.meridiem{font-size:13px;letter-spacing:.05em;margin-left:3px}.mass-label{font-size:12px;color:var(--muted);margin-top:8px;display:block}.church h3{font-size:24px;letter-spacing:-.5px;line-height:1.2}.city{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-bottom:6px}.address{font-size:14px;color:var(--muted);margin-top:10px;max-width:320px}.card-bottom{padding:14px 22px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f5f6f0}.event-status{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent)}.directions{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border-radius:8px;background:var(--green);color:white;text-decoration:none;font-size:13px;font-weight:550;min-height:43px}.directions:hover{background:#18362b}.directions svg{width:15px;height:15px}.no-address{font-size:12px;color:var(--muted)}.status-line{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;min-height:24px;color:var(--muted);font-size:11px}.text-button{background:none;border:0;padding:8px 4px;color:var(--green);font-size:12px;min-height:36px}.text-button:hover{text-decoration:underline}
+    .other-section{padding-top:25px;border-top:1px solid var(--line)}h2{font-size:26px;letter-spacing:-.5px}.other-section>p{font-size:14px;color:var(--muted);margin-top:5px}.date-controls{display:flex;gap:10px;margin:20px 0 12px;align-items:stretch}.date-field{flex:1;min-width:0;background:var(--white);border:1px solid #bfc7bc;border-radius:9px;padding:8px 13px;display:flex;flex-direction:column}.date-field label{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:650}.date-field input{color:var(--ink);width:100%;background:transparent;border:0;min-height:31px;padding:0;font-size:16px;color-scheme:light}.show-button{border:0;border-radius:9px;padding:12px 23px;color:white;background:var(--green);font-size:14px}.shortcuts{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}.shortcut{background:none;border:1px solid #d5dacf;border-radius:6px;padding:7px 13px;min-height:38px;color:var(--green);font-size:12px}.shortcut:hover{background:#e9ede3}.selected-heading{margin:23px 0 12px;font-size:16px;font-weight:550;font-family:inherit;letter-spacing:0}.empty{background:#fffefa;border:1px dashed #cdd2c6;border-radius:13px;padding:27px 24px}.empty strong{display:block;font:23px/1.25 Georgia,serif;margin-bottom:8px}.empty p{font-size:14px;color:var(--muted)}.loading{padding:32px 24px;border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:14px}.loading:before{content:"";display:inline-block;width:13px;height:13px;border:2px solid #cad2c7;border-top-color:var(--green);border-radius:50%;margin-right:10px;vertical-align:-2px;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.notice{padding:12px 16px;background:#eee7d7;border:1px solid #ded1b7;border-radius:9px;font-size:12px;margin-bottom:20px;color:#685433}footer{border-top:1px solid var(--line);margin-top:32px;padding-top:20px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:11px}footer p{max-width:420px}footer .cross{font:20px Georgia,serif;color:#9b9f8b}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:520px){.page{padding:25px 18px 24px}.masthead{margin-bottom:28px}header>p{font-size:15px;margin-bottom:26px}.section-heading{align-items:flex-start;flex-direction:column;gap:3px}.mass-main{padding:22px 20px;gap:20px}.time-block{min-width:100px;padding-right:19px}.mass-time{font-size:30px}.church h3{font-size:22px}.address{font-size:13px}.card-bottom{padding:12px 18px}.date-controls{gap:8px}.show-button{padding:12px 17px}.event-status{max-width:110px}}@media(max-width:360px){.mass-main{display:block}.time-block{border-right:0;border-bottom:1px solid var(--line);padding:0 0 15px;margin-bottom:16px}.mass-label{display:inline;margin-left:10px}.mass-time{display:inline}}@media(prefers-reduced-motion:reduce){.loading:before{animation:none}}
+  </style>
+  <script>window.WHEREIS_CONFIG = {apiUrl:"https://script.google.com/macros/s/AKfycbyy08kndNBa86P7FwASvL-TLuWozcrBfOBi79HEH-J4tWtVDCQdu-nJSOpuDqApl9Bf/exec"};</script>
+</head>
+<body>
+  <main class="page">
+    <div class="masthead"><div class="mark" aria-hidden="true"><svg width="18" height="26" viewBox="0 0 18 26" fill="none"><path d="M9 2v22M2 9h14" stroke="currentColor" stroke-width="1.5"/></svg></div><div><div class="brand">Fr. Bobby Vogel</div></div></div>
+    <header><h1>Where is Fr. Bobby?</h1><p>My Mass times and parish directions.</p></header>
+    <div id="preview-notice" class="notice" hidden>Design preview · Sample times only. This preview is not a live Mass schedule.</div>
+    <section class="today-section" aria-labelledby="today-label">
+      <div class="section-heading"><h2 id="today-label" class="eyebrow" style="font-family:inherit">Today’s Masses</h2><p id="today-date" class="date-text"></p></div>
+      <div id="today-results" class="mass-list" aria-live="polite" aria-busy="true"><div class="loading">Checking today’s schedule…</div></div>
+      <div class="status-line"><span id="today-updated"></span><button id="refresh" class="text-button" type="button">Refresh schedule ↻</button></div>
+    </section>
+    <section class="other-section" aria-labelledby="other-heading">
+      <h2 id="other-heading">Planning another day?</h2><p>Choose a date to see where I’ll be.</p>
+      <form id="date-form" class="date-controls"><div class="date-field"><label for="date-picker">Choose a day</label><input type="date" id="date-picker" required aria-describedby="date-range"></div><button class="show-button" type="submit">Find Mass</button></form>
+      <span id="date-range" class="sr-only">Choose a date within the past year or the next two years.</span>
+      <div class="shortcuts"><button class="shortcut" type="button" data-shortcut="tomorrow">Tomorrow</button><button class="shortcut" type="button" data-shortcut="sunday">This Sunday</button></div>
+      <div id="selected-panel" hidden><h3 class="selected-heading" id="selected-date"></h3><div id="selected-results" class="mass-list" aria-live="polite"></div><div class="status-line"><span id="selected-updated"></span></div></div>
+    </section>
+    <footer><p>All times are Eastern Time.<br>Plans can change; check back before heading out.</p><span class="cross" aria-hidden="true">✝</span></footer>
+    <noscript><p>Please enable JavaScript to view the Mass schedule.</p></noscript>
+  </main>
+  <script>
+  (() => {
+    'use strict';
+    const config = window.WHEREIS_CONFIG || {};
+    const zone = config.timeZone || 'America/Indiana/Indianapolis';
+    const params = new URLSearchParams(location.search);
+    // Preview is explicit and visibly labelled; never silently substitute sample data.
+    const demo = params.get('preview') === '1';
+    const $ = id => document.getElementById(id);
+    const requestVersions = {today: 0, selected: 0};
+    const cache = new Map();
+    let currentToday = dateKey(new Date());
+    let selectedKey = '';
+    let lastRefresh = 0;
+
+    function dateKey(date) {
+      const parts = new Intl.DateTimeFormat('en-US', {timeZone: zone, year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(date);
+      const get = type => parts.find(p => p.type === type).value;
+      return `${get('year')}-${get('month')}-${get('day')}`;
+    }
+    function shiftDate(key, days) {
+      const d = new Date(key + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + days); return d.toISOString().slice(0,10);
+    }
+    function validDate(key) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(key || '')) return false;
+      const d = new Date(key + 'T12:00:00Z'); return !isNaN(d) && d.toISOString().slice(0,10) === key;
+    }
+    function prettyDate(key) {
+      return new Intl.DateTimeFormat('en-US', {timeZone:'UTC',weekday:'long',month:'long',day:'numeric',year:'numeric'}).format(new Date(key+'T12:00:00Z'));
+    }
+    function el(tag, cls, text) { const node=document.createElement(tag); if(cls)node.className=cls; if(text)node.textContent=text; return node; }
+    function empty(target, title, message) { const box=el('div','empty');box.append(el('strong','',title),el('p','',message));target.replaceChildren(box); }
+
+    function renderMass(mass, key) {
+      const card=el('article','mass-card'), main=el('div','mass-main'), timeBlock=el('div','time-block');
+      const parts=new Intl.DateTimeFormat('en-US',{timeZone:zone,hour:'numeric',minute:'2-digit',hour12:true}).formatToParts(new Date(mass.start));
+      const clock=parts.filter(p=>['hour','minute','literal'].includes(p.type)).map(p=>p.value).join('').trim();
+      const period=parts.find(p=>p.type==='dayPeriod').value;
+      const time=el('time','mass-time',clock);time.dateTime=mass.start;time.append(el('span','meridiem',period));
+      timeBlock.append(time,el('span','mass-label',mass.label));
+      const church=el('div','church');if(mass.city)church.append(el('p','city',mass.city));
+      church.append(el('h3','',mass.parish),el('p','address',mass.address||'Street address not yet listed.'));
+      main.append(timeBlock,church);const bottom=el('div','card-bottom');
+      const now=Date.now();let status='Scheduled';
+      if(key===currentToday){status=now>=Date.parse(mass.end)?'Earlier today':now>=Date.parse(mass.start)?'In progress':'Upcoming today';}
+      else if(key<currentToday)status='Past date';
+      const state=el('span','event-status');state.append(el('span','dot'),document.createTextNode(status));bottom.append(state);
+      if(mass.address){
+        const link=el('a','directions','Get directions');
+        const url=new URL('https://www.google.com/maps/dir/');url.search=new URLSearchParams({api:'1',destination:mass.parish+', '+mass.address,travelmode:'driving'}).toString();
+        link.href=url.href;link.target='_blank';link.rel='noopener noreferrer';link.setAttribute('aria-label',`Get directions to ${mass.parish}${mass.city?', '+mass.city:''} in Google Maps (opens a new tab)`);
+        const arrow=el('span','','↗');arrow.setAttribute('aria-hidden','true');link.append(arrow);bottom.append(link);
+      }else bottom.append(el('span','no-address','Directions pending'));
+      card.append(main,bottom);return card;
+    }
+
+    function demoData(key) {
+      const sunday=new Date(key+'T12:00:00Z').getUTCDay()===0;
+      const entries=sunday?[
+        {time:'08:15',name:'St. Bridget Catholic Church',city:'Liberty',address:'404 E. Vine Street, Liberty, IN 47353'},
+        {time:'10:30',name:'St. Gabriel Catholic Church',city:'Connersville',address:'232 W. Ninth Street, Connersville, IN 47331'}
+      ]:[{time:'08:30',name:'St. Mary Catholic Church',city:'Rushville',address:'512 N. Perkins Street, Rushville, IN 46173'}];
+      // Compute the current Eastern offset at noon of this demonstration day.
+      const midday=new Date(key+'T17:00:00Z');
+      const tz=new Intl.DateTimeFormat('en-US',{timeZone:zone,timeZoneName:'longOffset'}).formatToParts(midday).find(p=>p.type==='timeZoneName').value.replace('GMT','');
+      return {ok:true,date:key,timeZone:zone,updatedAt:new Date().toISOString(),masses:entries.map(e=>{const start=new Date(key+'T'+e.time+':00'+tz);return {start:start.toISOString(),end:new Date(start.getTime()+3600000).toISOString(),label:'Mass',parish:e.name,city:e.city,address:e.address};})};
+    }
+
+    function validateResponse(data,key) {
+      if (!data || !data.ok) throw new Error(data?.error || 'CALENDAR_UNAVAILABLE');
+      if (data.date!==key || data.timeZone!==zone || !Array.isArray(data.masses) || !Number.isFinite(Date.parse(data.updatedAt))) throw new Error('INVALID_RESPONSE');
+      for(const m of data.masses){
+        if(!['parish','city','address','label','start','end'].every(k=>typeof m[k]==='string') || !Number.isFinite(Date.parse(m.start)) || !Number.isFinite(Date.parse(m.end)) || dateKey(new Date(m.start))!==key)throw new Error('INVALID_RESPONSE');
+      }
+      return data;
+    }
+
+    async function fetchSchedule(key, force=false) {
+      if (demo) return demoData(key);
+      const familyKey = new URLSearchParams(location.hash.slice(1)).get('family') || '';
+      if (!/^[a-f0-9]{64}$/.test(familyKey)) throw new Error('FAMILY_LINK_REQUIRED');
+      const saved = cache.get(key);
+      if (!force && saved && Date.now() - saved.time < 60000) return saved.data;
+
+      const endpoint = config.apiUrl || '';
+      if (!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(endpoint)) {
+        throw new Error('NOT_CONNECTED');
+      }
+
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 20000);
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          body: new URLSearchParams({ date: key, access: familyKey }),
+          credentials: 'omit',
+          referrerPolicy: 'no-referrer',
+          signal: controller.signal
+        });
+        if (!response.ok) throw new Error('CONNECTION_FAILED');
+        const data = validateResponse(await response.json(), key);
+        cache.set(key, { time: Date.now(), data });
+        return data;
+      } finally {
+        clearTimeout(timeout);
+      }
+    }
+
+    async function load(key,slot,force=false) {
+      const version=++requestVersions[slot],target=$(slot+'-results'),updated=$(slot+'-updated');
+      target.setAttribute('aria-busy','true');target.replaceChildren(el('div','loading','Checking the Mass schedule…'));updated.textContent='';
+      try{
+        const data=await fetchSchedule(key,force);if(version!==requestVersions[slot])return;
+        const masses=[...data.masses].sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
+        if(masses.length)target.replaceChildren(...masses.map(m=>renderMass(m,key)));
+        else empty(target,'No Mass listed.','There isn’t a public Mass on my calendar for this day. Try another date.');
+        updated.textContent=demo?'Sample schedule · preview only':'Checked '+new Intl.DateTimeFormat('en-US',{timeZone:zone,hour:'numeric',minute:'2-digit'}).format(new Date(data.updatedAt))+' Eastern';
+      }catch(error){
+        if(version!==requestVersions[slot])return;
+        if(error.message==='FAMILY_LINK_REQUIRED')empty(target,'Open your family link.','Use the full link Fr. Bobby shared with you to see his Mass schedule.');
+        else if(error.message==='NOT_CONNECTED')empty(target,'Schedule coming soon.','The calendar connection is being set up. Please check back soon.');
+        else if(error.message==='DATE_OUT_OF_RANGE')empty(target,'Choose a closer date.','The schedule covers the past year and the next two years.');
+        else empty(target,'The schedule couldn’t load.','Please try Refresh schedule in a moment. A connection problem does not mean there is no Mass.');
+      }finally{if(version===requestVersions[slot])target.setAttribute('aria-busy','false');}
+    }
+
+    function selectDay(key) {
+      if(!validDate(key))return;
+      selectedKey=key;$('date-picker').value=key;$('selected-panel').hidden=false;$('selected-date').textContent=prettyDate(key);
+      const url=new URL(location.href);url.searchParams.set('date',key);history.replaceState(null,'',url);
+      load(key,'selected');
+    }
+    function updateDateControls() {
+      $('today-date').textContent=prettyDate(currentToday);$('date-picker').min=shiftDate(currentToday,-366);$('date-picker').max=shiftDate(currentToday,730);
+      const day=new Date(currentToday+'T12:00:00Z').getUTCDay();const sunday=shiftDate(currentToday,(7-day)%7);
+      document.querySelector('[data-shortcut="sunday"]').textContent=day===0?'Today · Sunday':'This Sunday';
+      return sunday;
+    }
+    function refresh(force=true) {
+      lastRefresh=Date.now();const newToday=dateKey(new Date());if(newToday!==currentToday){currentToday=newToday;updateDateControls();}
+      load(currentToday,'today',force);if(selectedKey)load(selectedKey,'selected',force);
+    }
+    window.addEventListener('hashchange', () => location.reload());
+    $('preview-notice').hidden=!demo;
+    if (!demo && !/^[a-f0-9]{64}$/.test(new URLSearchParams(location.hash.slice(1)).get('family') || '')) {
+      document.querySelector('.other-section').hidden = true;
+      $('refresh').hidden = true;
+      $('today-results').setAttribute('aria-busy','false');
+      empty($('today-results'), 'Open your family link.', 'Use the full link Fr. Bobby shared with you to see his Mass schedule.');
+      return;
+    }
+    updateDateControls();$('date-picker').value=shiftDate(currentToday,1);
+    $('date-form').addEventListener('submit',event=>{event.preventDefault();if(event.target.reportValidity())selectDay($('date-picker').value);});
+    $('date-picker').addEventListener('change',()=>{if($('date-picker').checkValidity())selectDay($('date-picker').value);});
+    document.querySelectorAll('[data-shortcut]').forEach(button=>button.addEventListener('click',()=>selectDay(button.dataset.shortcut==='tomorrow'?shiftDate(currentToday,1):updateDateControls())));
+    $('refresh').addEventListener('click',()=>refresh(true));
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastRefresh>60000)refresh();});
+    setInterval(()=>{if(!document.hidden)refresh();},300000);
+    refresh();
+    const initial=params.get('date');if(validDate(initial)&&initial>=$('date-picker').min&&initial<=$('date-picker').max)selectDay(initial);
+  })();
+  </script>
+</body>
+</html>
